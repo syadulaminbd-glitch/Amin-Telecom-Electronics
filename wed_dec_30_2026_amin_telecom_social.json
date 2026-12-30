@@ -1,0 +1,18 @@
+{
+  "title": "amin-telecom-social",
+  "participants": {
+    "user": "syadulaminbd-glitch"
+  },
+  "messages": [
+    {
+      "id": "cad2dc60-f2c9-437a-875a-761ba00c1a76",
+      "role": "user",
+      "content": "amin-telecom-social"
+    },
+    {
+      "id": "cad2dc60-f2c9-437a-875a-761ba00c1a76-response",
+      "role": "assistant",
+      "content": "I couldn’t find `amin-telecom-social` in the accessible GitHub repositories or public search. Send the repository URL or owner/name, and I can inspect it."
+    }
+  ]
+}
